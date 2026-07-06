@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+}
+
+::selection {
+  background: #D4AF37;
+  color: #0B0B0C;
+}
+
+.eyebrow {
+  @apply text-[11px] tracking-luxury uppercase text-gold flex items-center gap-2.5;
+}
+.eyebrow::before {
+  content: '';
+  width: 20px;
+  height: 1px;
+  background: theme('colors.gold');
+}
